@@ -83,7 +83,7 @@ set("n", "<C-g>n", "<cmd>CompileNextError<cr>")
 set("n", "<C-g>p", "<cmd>CompilePrevError<cr>")
 set("n", "<C-g>]", "<cmd>CompileNextFile<cr>")
 set("n", "<C-g>[", "<cmd>CompilePrevFile<cr>")
-set("n", "gf", compile_mode._gf)
+-- set("n", "gf", compile_mode._gf)
 set("n", "<C-w>f", compile_mode._CTRL_W_f)
 set("n", "<C-g>f", "<cmd>NextErrorFollow<cr>")
 
